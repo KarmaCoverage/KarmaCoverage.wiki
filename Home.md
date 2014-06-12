@@ -16,9 +16,7 @@ There are a few pieces of software that need to be tied together.
 
 ---
 
-This Infograph will make more since after reading the description.
-
-(http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/) 
+[This Infograph will make more since after reading the description.](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/) 
 ![](http://i.imgur.com/Y8ogkUl.png)
 
 ----Unorganized 1st Draft Description---
