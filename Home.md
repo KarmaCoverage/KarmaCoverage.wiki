@@ -13,12 +13,20 @@ There are a few pieces of software that need to be tied together.
 
 4. Email - anonymous craigslist style, also for delivery of Coverage Requests
 
+This Infograph will make more since after reading the description. 
 ![](http://i.imgur.com/Y8ogkUl.png)
 
 ----Unorganized 1st Draft Description---
-There are two halves of KarmaCoverage concept. The first half is a social network for Giving, it is a place where you come to tell your 1st/2nd degree connections "I got your back" & "I am willing to review your Coverage Request" if you have a loss. This half includes 2 Ripple Trust Line Networks. The first is the "Crowd", User-to-User with Rippling enabled so "help" can pass through 1st degree connections to 2nd degree connections. The second is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" given via the User-to-User network. The higher percentage of the Crowd the Crowd that approves of a Coverage Request the higher the level of Matching from the KarmaAccount. More detail about matching later. This is run as a charity and all funds belong to the user base, Directly (in user wallets) and indirectly (in the KarmaAccount).
 
-The Second half is the business half. While the first half could charge a fee, The goal is to capture some of the advertising money the insurance industry spends every year and return it to the user base via the KarmaAccount. 
+There are two halves of KarmaCoverage concept. 
+
+The first half is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss. 
+
+This half includes 2 Ripple Trust Line Networks. The first is the "Crowd", User-to-User with Rippling enabled so "help" sent can pass through 1st degree connections to 2nd degree connections. The second Trust Line network is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" sent via the User-to-User network. The higher percentage of the Crowd that approves of a Coverage Request, results in a higher the level of Matching from the KarmaAccount. More detail about matching later. This half of the concept is run as a charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
+
+The Second half is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the Advertising & Lead Generation money the insurance industry spends every year and return it to the user base by putting the revenue into the KarmaAccount. 
+
+I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to be passed through to the technical developers. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust.
 
 
 
