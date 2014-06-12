@@ -22,7 +22,10 @@ There are two halves of KarmaCoverage concept.
 
 The first half is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss. 
 
-This half includes 2 Ripple Trust Line Networks. The first is the "Crowd", User-to-User with Rippling enabled so "help" sent can pass through 1st degree connections to 2nd degree connections. The second Trust Line network is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" sent via the User-to-User network. The higher percentage of the Crowd that approves of a Coverage Request, results in a higher the level of Matching from the KarmaAccount. More detail about matching later. This half of the concept is run as a charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
+This half includes 2 Ripple Trust Line Networks. 
+
+The first represents the "Crowd", User-to-User Trust lines with Rippling enabled so "help" sent can pass through 1st degree connections to 2nd degree connections... 
+The second Trust Line network is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" sent via the User-to-User network. The higher percentage of the Crowd that approves of a Coverage Request, results in a higher the level of Matching from the KarmaAccount. More detail about matching later. This half of the concept is run as a charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
 The Second half is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the Advertising & Lead Generation money the insurance industry spends every year and return it to the user base by putting the revenue into the KarmaAccount. 
 
