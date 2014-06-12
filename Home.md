@@ -29,7 +29,11 @@ The second Trust Line network is a Hub & Spoke network with the KarmaAccount act
 
 The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the Advertising & Lead Generation money the insurance industry spends every year and return it to the user base by putting the revenue into the KarmaAccount. 
 
-I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to be passed through to the technical developers. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust.
+I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to pass through to the technical development team. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust. I want the entire project to be OpenSource.
+
+More can be read at www.reddit.com/r/karmacoverage 
+
+I will post more detail here, time permitting. 
 
 
 
