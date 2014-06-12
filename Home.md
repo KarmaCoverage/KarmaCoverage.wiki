@@ -39,7 +39,7 @@ Links to other material I have worked on...
 
 2. Short Explanation (including 1st idea for Matching) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/)
 
-3. This (Crowd + Insurance) is inevitable, here is the competition ([Watch the FriendSureance Video - youtube](http://www.youtube.com/watch?v=FTTZbKQ1aQI)) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/21039k/competition/)
+3. This (Crowd + Insurance) is inevitable, here is the competition ([Watch the FriendSureance Video - youtube](http://www.youtube.com/watch?v=FTTZbKQ1aQI)) - [List of Competition - Reddit](http://www.reddit.com/r/KarmaCoverage/comments/21039k/competition/)
 
 
 I will post more detail here, time permitting. 
