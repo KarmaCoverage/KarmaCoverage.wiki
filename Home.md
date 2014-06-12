@@ -31,6 +31,8 @@ The Second half of KarmaCoverage is the business half. While the first half coul
 
 I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to pass through to the technical development team. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust. I want the entire project to be OpenSource.
 
+---
+
 More can be read at www.reddit.com/r/karmacoverage 
 
 Links to other material I have worked on...
