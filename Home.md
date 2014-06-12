@@ -27,6 +27,26 @@ This half includes 2 Ripple Trust Line Networks.
 The first represents the "Crowd", User-to-User Trust lines with Rippling enabled so "help" sent can pass through 1st degree connections to 2nd degree connections... 
 The second Trust Line network is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" sent via the User-to-User network. A higher percentage of the Crowd that approves of a Coverage Request, results in a higher the level of Matching from the KarmaAccount. More detail about matching later. This half of the concept is run as a charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
+In an effort to make it easier for people to understand how KarmaCoverage Matching works this is an alternative proposal the the Network Size method... 
+
+Let us know what you think
+
+
+
+| % of Crowd Approval |  $ Matching| Total Coverage|
+| :---------------------:|:----------:|:--------------:|
+|           5%                 | $2.50 | $187.50    
+|          10%                | $3.00 | $400.00
+|          20%                | $3.50 | $850.00  
+|          30%                | $4.00 | $1350.00 
+|          40%                | $4.50 | $1900.00
+|          50%                | $5.00 | $2500.00
+
+
+This example is for a $100 user,
+
+* Who has paid $50 into the KarmaAccount
+* Made a $50 deposit into their own account
 The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the Advertising & Lead Generation money the insurance industry spends every year and return it to the user base by putting the revenue into the KarmaAccount. 
 
 I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to pass through to the technical development team. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust. I want the entire project to be OpenSource.
