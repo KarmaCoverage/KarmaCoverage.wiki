@@ -29,7 +29,7 @@ The second Trust Line network is a Hub & Spoke network with the KarmaAccount act
 
 > In an effort to make it easier for people to understand how KarmaCoverage Matching works this is an alternative proposal the the Network Size method... 
 
-> Let us know what you think
+> User 1st+2nd degree network size of 500 (ie 500 Coverage Requests delivered)
 
 
 
