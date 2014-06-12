@@ -16,7 +16,9 @@ There are a few pieces of software that need to be tied together.
 
 ---
 
-This Infograph will make more since after reading the description. 
+This Infograph will make more since after reading the description.
+
+(http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/) 
 ![](http://i.imgur.com/Y8ogkUl.png)
 
 ----Unorganized 1st Draft Description---
@@ -63,7 +65,7 @@ Links to other material I have worked on...
 
 1. Slides explaining the problem and solution - [Imgur](http://imgur.com/a/3SQsY) 
 
-2. Short Explanation (including 1st idea for Matching) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/)
+2. Short Explanation (using 1st idea for Matching) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/)
 
      2.a [2nd Idea for Matching](http://www.reddit.com/r/KarmaCoverage/comments/27an1b/new_matching_proposal/)
 
