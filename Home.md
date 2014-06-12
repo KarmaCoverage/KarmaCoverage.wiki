@@ -33,6 +33,16 @@ I would like to allocate 20% of the business half to technical developers foreve
 
 More can be read at www.reddit.com/r/karmacoverage 
 
+Links to other material I have worked on...
+Slides explaining the problem and solution - [Imgur](http://imgur.com/a/3SQsY) 
+
+
+Short Explanation (including 1st idea for Matching) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/)
+
+
+This is inevitable, here is the competition (watch the FriendSurance video) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/21039k/competition/)
+
+
 I will post more detail here, time permitting. 
 
 
