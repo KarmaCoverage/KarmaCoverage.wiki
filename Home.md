@@ -1,6 +1,6 @@
 Welcome to the KarmaCoverage wiki!
 
-The goal of KarmaCoverage is to Crowdfund of Home & Auto related losses, that are not covered by traditional insurance. We plan to operate at 100% efficiency (_**100% of user money is returned to users**_), as opposed to traditional insurance industry 60% efficency (_**only 60% of premiums are returned to policy holders**_) The result of this will enable a lot of people to save money on their traditional insurance by using higher deductibles, and get coverage for small losses that fall into traditional insurance policy "loop-holes". This is accomplished with a crowdfunding network to cover small losses, under $3000 USD.
+The goal of KarmaCoverage is to Crowdfund of Home & Auto related losses, that are not covered by traditional insurance. We plan to operate at 100% efficiency (_100% of user money is returned to users_), as opposed to traditional insurance industry operating at 60% efficiency (_only 60% of premiums are returned to policy holders_) The result of this will enable a lot of people to save money on their traditional insurance by using higher deductibles, and get coverage for small losses that fall into traditional insurance policy "loop-holes". This is accomplished with a crowdfunding network to cover small losses, under $3000 USD.
 
 There are a few pieces of software that need to be tied together. 
 
