@@ -25,13 +25,13 @@ There are two halves of KarmaCoverage concept.
 
 The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss event. 
 
+This network is also used for posting Coverage Requests. A Coverage Request is a Story, told by the home/auto owner. It should include proof of insurance, photos, bids for fixing the project, and post project completion proof. 
+
 This half includes a Ripple Gateway and payment network. 
 
 The payment network will be a Hub & Spoke network with a KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" (money) sent User-to-User when a Coverage Request is reviewed. As a higher percentage of the Crowd approves of a Coverage Request, the KarmaAccount will send a higher lever of Matching funds. More detail about matching later. This half of the concept is run as a legal charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
 > To understand how KarmaCoverage Matching Funds works you first need to know that a Coverage Request will only be delivered to a user's 1st+2nd degree network (facebook, linkedin, twitter, email, etc). 
-
-> A Coverage Request is a Story, told by the home/auto owner. It should include proof of insurance, photos, bids for fixing the project, and post project completion proof. 
 
 > Example of a User with a 1st+2nd degree network size of 500 (ie 500 Coverage Requests delivered)
 
