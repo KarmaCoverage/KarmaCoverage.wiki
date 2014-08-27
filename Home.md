@@ -27,7 +27,7 @@ There are a few pieces of software that need to be tied together. (these are not
 
 There are two halves of KarmaCoverage concept. The first half is the Karma network built for crowdfunding loopholes and run as a charity. The second half is an advertising & lead generation business which is a for profit company.
 
-The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss event. And I have put some money in my account to prove it.
+The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss event. I have put some money in my account to prove it.
 
 This network is also used for posting Coverage Requests. A Coverage Request is a Story, told by the home/auto owner. It should include proof of insurance, photos, bids for fixing the project, and post project completion proof. 
 
