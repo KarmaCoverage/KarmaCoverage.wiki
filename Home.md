@@ -27,7 +27,7 @@ The first half of KarmaCoverage is a social network for Giving, it is a place wh
 
 This network is also used for posting Coverage Requests. A Coverage Request is a Story, told by the home/auto owner. It should include proof of insurance, photos, bids for fixing the project, and post project completion proof. 
 
-The second half includes a Ripple Gateway and payment network (hosted wallets w/Rippling enabled). 
+This first half also includes a Ripple Gateway and payment network (hosted wallets w/Rippling enabled). 
 
 The payment network will be a Hub & Spoke network with a KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" (money) sent User-to-User when a Coverage Request is reviewed. As a higher percentage of the Crowd approves of a Coverage Request, the KarmaAccount will send a higher lever of Matching funds. More detail about matching later. This half of the concept is run as a legal charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
@@ -47,10 +47,12 @@ The payment network will be a Hub & Spoke network with a KarmaAccount acting as 
 > |          50%                | 5.00 | 2500.00
 
 
-> This example is for a user who has paid $100, there could be other pricing tiers ie; $10 still split 50%/50%
+> This example is for a user who has paid $100, there could be other pricing tiers ie; $10 still split 50/50
 
 > * Who has paid $50 into the KarmaAccount
 > * Made a $50 deposit into their own account
+
+> Each user who approves the Coverage Request personaly sends 10% of the $50 deposited into their own wallet as "help" Then the above table is used to determine how much Matching Funds the KarmaAccount will send.
 
 The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the $100s of million of dollars in Advertising & Lead Generation money the insurance industry spends every year and give it back to the user base by putting 50% of advertising revenue into the KarmaAccount, which ultimately goes to the user base. 
 
