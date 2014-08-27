@@ -27,7 +27,7 @@ The first half of KarmaCoverage is a social network for Giving, it is a place wh
 
 This network is also used for posting Coverage Requests. A Coverage Request is a Story, told by the home/auto owner. It should include proof of insurance, photos, bids for fixing the project, and post project completion proof. 
 
-This half includes a Ripple Gateway and payment network. 
+The second half includes a Ripple Gateway and payment network. 
 
 The payment network will be a Hub & Spoke network with a KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" (money) sent User-to-User when a Coverage Request is reviewed. As a higher percentage of the Crowd approves of a Coverage Request, the KarmaAccount will send a higher lever of Matching funds. More detail about matching later. This half of the concept is run as a legal charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
