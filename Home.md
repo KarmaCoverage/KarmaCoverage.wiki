@@ -25,7 +25,7 @@ There are a few pieces of software that need to be tied together. (these are not
 
 ----Unorganized 1st Draft Description---
 
-There are two halves of KarmaCoverage concept, the Karma network used for crowdfunding loopholes is a charity, and the advertising business for profit.
+There are two halves of KarmaCoverage concept. The Karma network is built for crowdfunding loopholes and run as a charity. The second half is an advertising & lead generation business which is a for profit company.
 
 The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss event. And I have put some money in my account to prove it.
 
