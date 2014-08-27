@@ -56,7 +56,7 @@ The payment network will be a Hub & Spoke network with a KarmaAccount acting as 
 
 The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the $100s of million of dollars in Advertising & Lead Generation money the insurance industry spends every year and give it back to the user base by putting 50% of advertising revenue into the KarmaAccount, which ultimately goes to the user base. 
 
-I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to pass through to the technical development team. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust. I want the entire project to be OpenSource.
+I want the entire project to be OpenSource.
 
 ---
 
@@ -66,13 +66,11 @@ Links to other material I have worked on (none is set in stone, some is confusin
 
 1. Slides explaining the problem and solution - [Imgur](http://imgur.com/a/3SQsY) 
 
-2. Short Explanation (using 1st idea for Matching) - [Reddit](http://www.reddit.com/r/KarmaCoverage/comments/226xj4/the_shortest_explanation_so_far/)
-
-     2.a [2nd Idea for Matching](http://www.reddit.com/r/KarmaCoverage/comments/27an1b/new_matching_proposal/)
+2. [Idea for Matching](http://www.reddit.com/r/KarmaCoverage/comments/27an1b/new_matching_proposal/)
 
 3. This idea (Crowd + Insurance) is inevitable, here is the competition 
 
-[Watch the FriendSureance Video - youtube](http://www.youtube.com/watch?v=FTTZbKQ1aQI)
+[Watch the FriendSureance Video - youtube Very good!](http://www.youtube.com/watch?v=FTTZbKQ1aQI)
 
 
 [List of Competition - Reddit](http://www.reddit.com/r/KarmaCoverage/comments/21039k/competition/)
