@@ -1,8 +1,8 @@
 Welcome to the KarmaCoverage wiki!
 
-The goal of KarmaCoverage is to Crowdfund of Home & Auto related losses, that are not covered by traditional insurance. We plan to operate at 100% efficiency (_100% of user money is returned to users_), as opposed to traditional insurance industry operating at 60% efficiency (_only 60% of premiums are returned to policy holders_) The result of this will enable a lot of people to save money on their traditional insurance by using higher deductibles, and get coverage for small losses that fall into traditional insurance policy "loop-holes". This is accomplished with a crowdfunding network to cover small losses, under $3000 USD.
+The goal of KarmaCoverage is to Crowdfund of Home & Auto related loopholes, that are not covered by traditional insurance. We plan to operate at 100% efficiency (_100% of user money is returned to users_), as opposed to traditional insurance industry operating at 60% efficiency (_only 60% of premiums are returned to policy holders as claims checks_) The longterm result of this could enable a lot of people to save money on their traditional insurance by using higher deductibles, and get coverage for small losses that fall into traditional insurance policy "loopholes". This is accomplished with a crowdfunding network to cover small losses, under $3000 USD.(potential to go up to $10k)
 
-There are a few pieces of software that need to be tied together. 
+There are a few pieces of software that need to be tied together. (these are not set in stone)
 
 1. Ripple - for money movement & Trust Line network
 
@@ -23,16 +23,15 @@ There are a few pieces of software that need to be tied together.
 
 There are two halves of KarmaCoverage concept. 
 
-The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss. 
+The first half of KarmaCoverage is a social network for Giving, it is a place where you come to tell your 1st/2nd degree online connections "I got your back", & "I am willing to review your Coverage Request" if you have a loss event. 
 
-This half includes 2 Ripple Trust Line Networks. 
+This half includes a Ripple Gateway and payment network. 
 
-The first represents the "Crowd", User-to-User Trust lines with Rippling enabled so "help" sent can pass through 1st degree connections to 2nd degree connections... 
-The second Trust Line network is a Hub & Spoke network with the KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" sent via the User-to-User network. A higher percentage of the Crowd that approves of a Coverage Request, results in a higher the level of Matching from the KarmaAccount. More detail about matching later. This half of the concept is run as a charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
+The payment network will be a Hub & Spoke network with a KarmaAccount acting as the Hub. The KarmaAccount matches the "Help" (money) sent User-to-User when a Coverage Request is reviewed. As a higher percentage of the Crowd approves of a Coverage Request, the KarmaAccount will send a higher lever of Matching funds. More detail about matching later. This half of the concept is run as a legal charity and all funds belong to the user base, Directly (in user wallets) & Indirectly (in the KarmaAccount).
 
-> In an effort to make it easier for people to understand how KarmaCoverage Matching works this is an alternative proposal the the Network Size method... 
+> To understand how KarmaCoverage Matching Funds works you first need to know that a Coverage Request will only be delivered to a user's 1st+2nd degree network (facebook, linkedin, twitter, email, etc)
 
-> User 1st+2nd degree network size of 500 (ie 500 Coverage Requests delivered)
+> Example of a User with a 1st+2nd degree network size of 500 (ie 500 Coverage Requests delivered)
 
 
 
@@ -46,12 +45,12 @@ The second Trust Line network is a Hub & Spoke network with the KarmaAccount act
 > |          50%                | 5.00 | 2500.00
 
 
-> This example is for a $100 user,
+> This example is for a user who has paid $100, there could be other pricing tiers ie; $10 still split 50%/50%
 
 > * Who has paid $50 into the KarmaAccount
 > * Made a $50 deposit into their own account
 
-The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the $100s of million of dollars in Advertising & Lead Generation money the insurance industry spends every year and give it to the user base by putting 50% of revenue into the KarmaAccount, which ultimately goes to the user base. 
+The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the $100s of million of dollars in Advertising & Lead Generation money the insurance industry spends every year and give it back to the user base by putting 50% of advertising revenue into the KarmaAccount, which ultimately goes to the user base. 
 
 I would like to allocate 20% of the business half to technical developers forever! This will enable 20% of profit to pass through to the technical development team. I have never seen a corporate structure like this but if it works I can see it setting a big precedence. These will be non-voting shares, held in a Trust. I want the entire project to be OpenSource.
 
@@ -59,7 +58,7 @@ I would like to allocate 20% of the business half to technical developers foreve
 
 More can be read at www.reddit.com/r/karmacoverage 
 
-Links to other material I have worked on...
+Links to other material I have worked on (none is set in stone, some is confusing)...
 
 1. Slides explaining the problem and solution - [Imgur](http://imgur.com/a/3SQsY) 
 
