@@ -52,7 +52,7 @@ The payment network will be a Hub & Spoke network with a KarmaAccount acting as 
 > * Who has paid $50 into the KarmaAccount
 > * Made a $50 deposit into their own account
 
-> Each user who approves the Coverage Request personaly sends 10% of the $50 deposited into their own wallet as "help" Then the above table is used to determine how much Matching Funds the KarmaAccount will send.
+> Each user who approves the Coverage Request personaly sends 10% of the $50 deposited into their own wallet as "help". Then the above table is used to determine how much Matching Funds the KarmaAccount will send.
 
 The Second half of KarmaCoverage is the business half. While the first half could charge a fee (I prefer not), The goal is to capture some of the $100s of million of dollars in Advertising & Lead Generation money the insurance industry spends every year and give it back to the user base by putting 50% of advertising revenue into the KarmaAccount, which ultimately goes to the user base. 
 
